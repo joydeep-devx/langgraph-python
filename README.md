@@ -18,32 +18,31 @@ Unlike simple linear chains, LangGraph supports cycles, conditional routing, per
 - **Stateful AI Applications:** Maintain state and context across multiple interactions.
 - **Research & Automation:** Build AI systems capable of research, analysis, and task execution.
 
-
 ## LangGraph vs LangChain
 
 LangChain and LangGraph are complementary technologies within the LangChain ecosystem, but they solve different problems.
 
-| Aspect | LangChain | LangGraph |
-|---|---|---|
-| Primary purpose | Develop applications powered by LLMs | Orchestrate stateful workflows and agents |
-| Core abstraction | Components, models, tools, chains, agents | Graphs, state, nodes, edges |
-| Workflow | Generally straightforward pipelines or agent abstractions | Flexible graph-based execution |
-| Execution flow | Sequential or agent-driven | Sequential, branching, looping, parallel |
-| State management | Components and agent abstractions manage context as needed | Explicit graph state management |
-| Cycles & loops | Possible through agent abstractions | Native graph structure supports cycles |
-| Persistence | Depends on the integration or component | Built-in checkpointing capabilities |
-| Human intervention | Supported through integrations and application logic | First-class interrupt/resume patterns |
-| Best suited for | LLM integrations, chains, RAG, tool usage | Complex agents, controlled workflows, multi-agent systems |
+| Aspect             | LangChain                                                  | LangGraph                                                 |
+| ------------------ | ---------------------------------------------------------- | --------------------------------------------------------- |
+| Primary purpose    | Develop applications powered by LLMs                       | Orchestrate stateful workflows and agents                 |
+| Core abstraction   | Components, models, tools, chains, agents                  | Graphs, state, nodes, edges                               |
+| Workflow           | Generally straightforward pipelines or agent abstractions  | Flexible graph-based execution                            |
+| Execution flow     | Sequential or agent-driven                                 | Sequential, branching, looping, parallel                  |
+| State management   | Components and agent abstractions manage context as needed | Explicit graph state management                           |
+| Cycles & loops     | Possible through agent abstractions                        | Native graph structure supports cycles                    |
+| Persistence        | Depends on the integration or component                    | Built-in checkpointing capabilities                       |
+| Human intervention | Supported through integrations and application logic       | First-class interrupt/resume patterns                     |
+| Best suited for    | LLM integrations, chains, RAG, tool usage                  | Complex agents, controlled workflows, multi-agent systems |
 
 ### When to use what?
 
-| Use LangChain when... | Use LangGraph when... |
-|---|---|
-| You need to integrate an LLM into an application | You need to manage complex multi-step execution |
-| You want to build a simple RAG pipeline | Your workflow needs conditional branches or loops |
-| You need prompt templates, model integrations, or output parsing | Your agent needs state and persistence |
-| You want a straightforward chain or simpler agent abstraction | You need control over agent execution and tool cycles |
-| You need reusable LLM components | You need human approval, resumability, or coordinated agents |
+| Use LangChain when...                                            | Use LangGraph when...                                        |
+| ---------------------------------------------------------------- | ------------------------------------------------------------ |
+| You need to integrate an LLM into an application                 | You need to manage complex multi-step execution              |
+| You want to build a simple RAG pipeline                          | Your workflow needs conditional branches or loops            |
+| You need prompt templates, model integrations, or output parsing | Your agent needs state and persistence                       |
+| You want a straightforward chain or simpler agent abstraction    | You need control over agent execution and tool cycles        |
+| You need reusable LLM components                                 | You need human approval, resumability, or coordinated agents |
 
 > **In short:** LangChain provides building blocks for LLM applications, while LangGraph provides a framework to orchestrate complex, stateful AI workflows and agents. They can be used together.
 
@@ -51,18 +50,16 @@ LangChain and LangGraph are complementary technologies within the LangChain ecos
 
 The following directory contains the topics I plan to cover as I progress through LangGraph.
 
-| Folder | Topics |
-|---|---|
-| [01-Fundamentals](./01_Fundamentals/) | Graphs, state, nodes, edges, conditional edges, compilation |
-| [02-Workflows](./02_Workflows/) | Sequential, parallel, routing, and loop workflows |
-| [03-Agents](./03_Agents/) | Tool calling, ReAct, agent loops, tool execution |
-| [04-Memory](./04_Memory/) | Checkpointing, short-term memory, long-term memory |
-| [05-Human-in-the-Loop](./05_Human_in_the_Loop/) | Interrupts, human feedback, approval workflows |
+| Folder                                              | Topics                                                         |
+| --------------------------------------------------- | -------------------------------------------------------------- |
+| [01-Fundamentals](./01_Fundamentals/)               | Graphs, state, nodes, edges, conditional edges, compilation    |
+| [02-Workflows](./02_Workflows/)                     | Sequential, parallel, routing, and loop workflows              |
+| [03-Memory](./03_Memory/)                           | Checkpointing, short-term memory, long-term memory             |
+| [04-Agents](./04_Agents/)                           | Tool calling, ReAct, agent loops, tool execution               |
+| [05-Human-in-the-Loop](./05_Human_in_the_Loop/)     | Interrupts, human feedback, approval workflows                 |
 | [06-Multi-Agent Systems](./06_Multi_Agent_Systems/) | Multi-agent architectures, supervisor, collaboration, handoffs |
-| [07-Advanced](./07_Advanced/) | Subgraphs, streaming, persistence, advanced patterns |
-| [Mini-Projects](./mini_projects/) | Hands-on projects applying the concepts learned |
-
-
+| [07-Advanced](./07_Advanced/)                       | Subgraphs, streaming, persistence, advanced patterns           |
+| [Mini-Projects](./mini_projects/)                   | Hands-on projects applying the concepts learned                |
 
 ## Tech Stack
 
@@ -72,10 +69,8 @@ The following directory contains the topics I plan to cover as I progress throug
 - **Jupyter Notebook**
 - **Google Gemini**
 
-
-
 ## Repository Goal
 
 The goal of this repository is to develop a practical understanding of LangGraph — from its fundamental graph concepts to advanced agent architectures — through experimentation, implementation, and hands-on learning rather than theory alone.
 
-*Learning, building, and exploring Agentic AI with LangGraph.*
+_Learning, building, and exploring Agentic AI with LangGraph._
