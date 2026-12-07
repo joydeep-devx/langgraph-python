@@ -55,10 +55,11 @@ The following directory contains the topics I plan to cover as I progress throug
 | [01-Fundamentals](./01_Fundamentals/)               | Graphs, state, nodes, edges, conditional edges, compilation    |
 | [02-Workflows](./02_Workflows/)                     | Sequential, parallel, routing, and loop workflows              |
 | [03-Memory](./03_Memory/)                           | Checkpointing, short-term memory, long-term memory             |
-| [04-Agents](./04_Agents/)                           | Tool calling, ReAct, agent loops, tool execution               |
-| [05-Human-in-the-Loop](./05_Human_in_the_Loop/)     | Interrupts, human feedback, approval workflows                 |
-| [06-Multi-Agent Systems](./06_Multi_Agent_Systems/) | Multi-agent architectures, supervisor, collaboration, handoffs |
-| [07-Advanced](./07_Advanced/)                       | Subgraphs, streaming, persistence, advanced patterns           |
+| [04-Observability](./04_Observability/)             | Tool calling, ReAct, agent loops, tool execution               |
+| [05-Agents](./05_Agents/)                           | Tool calling, ReAct, agent loops, tool execution               |
+| [06-Human-in-the-Loop](./06_Human_in_the_Loop/)     | Interrupts, human feedback, approval workflows                 |
+| [07-Multi-Agent Systems](./07_Multi_Agent_Systems/) | Multi-agent architectures, supervisor, collaboration, handoffs |
+| [08-Advanced](./08_Advanced/)                       | Subgraphs, streaming, persistence, advanced patterns           |
 | [Mini-Projects](./mini_projects/)                   | Hands-on projects applying the concepts learned                |
 
 ## Tech Stack
